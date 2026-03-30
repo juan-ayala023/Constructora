@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+
+  --color-brand-blue: #1B3A6B;
+  --color-brand-blue-dark: #122850;
+  --color-brand-blue-mid: #2A5298;
+  --color-brand-blue-light: #6D96D8;
+  --color-brand-blue-pale: #EAF0FB;
+  --color-brand-orange: #F47920;
+  --color-brand-orange-light: #FAC190;
+  --color-brand-orange-pale: #FEF0E7;
+  --color-brand-gray: #6C757D;
+  --color-brand-gray-light: #F4F5F7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #1a1a1a;
+}
